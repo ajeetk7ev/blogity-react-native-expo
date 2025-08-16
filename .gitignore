@@ -1,0 +1,83 @@
+# ------------------------------------------------
+# Dependencies
+# ------------------------------------------------
+node_modules/
+
+# ------------------------------------------------
+# Expo (mobile)
+# ------------------------------------------------
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+mobile/node_modules/
+
+# Native
+mobile/.kotlin/
+mobile/*.orig.*
+mobile/*.jks
+mobile/*.p8
+mobile/*.p12
+mobile/*.key
+mobile/*.mobileprovision
+
+# Metro
+mobile/.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# Local env files
+.env
+.env*.local
+mobile/.env
+mobile/.env*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# ------------------------------------------------
+# Backend (Node.js / Express)
+# ------------------------------------------------
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/coverage/
+backend/.env
+backend/.env.*
+
+# Backend uploads / temp files
+backend/files/
+backend/data/
+*.sqlite
+*.db
+
+# ------------------------------------------------
+# Mobile uploads / generated files
+# ------------------------------------------------
+mobile/files/
+
+# ------------------------------------------------
+# Logs
+# ------------------------------------------------
+logs
+*.log
+*.lock
+
+# ------------------------------------------------
+# IDE / Editor
+# ------------------------------------------------
+.vscode/
+.idea/
+*.swp
+
+# ------------------------------------------------
+# Examples / test apps
+# ------------------------------------------------
+app-example
